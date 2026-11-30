@@ -31,11 +31,11 @@ I build reliable systems across backend, web, Android, and developer tooling. My
 ## GitHub Activity
 
 <!-- LIVE:START -->
-Updated **2026-11-29 UTC** · updated daily.
+Updated **2026-11-30 UTC** · updated daily.
 
 | Last-year contributions | Commits | Pull requests | Issues | PR reviews |
 | ---: | ---: | ---: | ---: | ---: |
-| 1972 | 943 | 70 | 2 | 0 |
+| 2001 | 959 | 87 | 2 | 0 |
 
 ![GitHub contribution history](assets/contributions.svg)
 
@@ -53,11 +53,11 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 **Languages across original repos:** TypeScript (21) · JavaScript (4) · Python (2) · Kotlin (1) · HTML (1) · Vue (1). Counts are repositories, not proficiency.
 
 ### Recent Pull Requests
-- [feat(desk,auth): Admin staff and roles; fix Desk authenticator set-up (BOLT-0123/0124)](https://github.com/hellomey/turbo/pull/52) — hellomey/turbo · merged
-- [fix(infra): Vercel ignore step from repo root; regenerate hm\_api (BOLT-0123)](https://github.com/hellomey/turbo/pull/51) — hellomey/turbo · merged
-- [feat(stall,desk,ui): fair sticker rules, Desk stall page, degree picker, smooth map (BOLT-0122)](https://github.com/hellomey/turbo/pull/50) — hellomey/turbo · merged
-- [feat(ui): 9-pose Mey everywhere, companion onboarding (BOLT-0121)](https://github.com/hellomey/turbo/pull/49) — hellomey/turbo · merged
-- [fix(infra,ui): one Vercel deploy per real change; uniform nav (BOLT-0120)](https://github.com/hellomey/turbo/pull/48) — hellomey/turbo · merged
+- [docs: product plan v2 (all exams, SaaS, Razorpay)](https://github.com/hellomey/turbo/pull/69) — hellomey/turbo · open
+- [fix(plan,readiness): plan setup prompt; Sunday Report on open (BOLT-0139)](https://github.com/hellomey/turbo/pull/68) — hellomey/turbo · open
+- [fix(auth): stay signed in across restarts and reloads (BOLT-0138)](https://github.com/hellomey/turbo/pull/67) — hellomey/turbo · open
+- [feat(marketing): sitemap lists the public pages, including /bot](https://github.com/hellomey/turbo/pull/66) — hellomey/turbo · merged
+- [perf(assets): compress app, Desk and site images 5.0 MB to 1.4 MB; API deploy notes](https://github.com/hellomey/turbo/pull/65) — hellomey/turbo · merged
 
 <sub>Contribution counts follow GitHub’s calendar rules and the workflow token’s visibility; they are not a count of every commit ever made. PRs above are the most recently updated public PRs.</sub>
 <!-- LIVE:END -->
