@@ -31,11 +31,11 @@ I build reliable systems across backend, web, Android, and developer tooling. My
 ## GitHub Activity
 
 <!-- LIVE:START -->
-Updated **2026-11-30 UTC** · updated daily.
+Updated **2026-12-01 UTC** · updated daily.
 
 | Last-year contributions | Commits | Pull requests | Issues | PR reviews |
 | ---: | ---: | ---: | ---: | ---: |
-| 2001 | 959 | 87 | 2 | 0 |
+| 2190 | 1106 | 126 | 2 | 0 |
 
 ![GitHub contribution history](assets/contributions.svg)
 
@@ -53,11 +53,11 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 **Languages across original repos:** TypeScript (21) · JavaScript (4) · Python (2) · Kotlin (1) · HTML (1) · Vue (1). Counts are repositories, not proficiency.
 
 ### Recent Pull Requests
-- [docs: product plan v2 (all exams, SaaS, Razorpay)](https://github.com/hellomey/turbo/pull/69) — hellomey/turbo · open
-- [fix(plan,readiness): plan setup prompt; Sunday Report on open (BOLT-0139)](https://github.com/hellomey/turbo/pull/68) — hellomey/turbo · open
-- [fix(auth): stay signed in across restarts and reloads (BOLT-0138)](https://github.com/hellomey/turbo/pull/67) — hellomey/turbo · open
-- [feat(marketing): sitemap lists the public pages, including /bot](https://github.com/hellomey/turbo/pull/66) — hellomey/turbo · merged
-- [perf(assets): compress app, Desk and site images 5.0 MB to 1.4 MB; API deploy notes](https://github.com/hellomey/turbo/pull/65) — hellomey/turbo · merged
+- [feat(papers): coverage, descriptive CA/CS, Tamil twins, assignment, add by URL, async runs](https://github.com/hellomey/turbo/pull/105) — hellomey/turbo · open
+- [feat(engagement): nudge planner, push, next action, milestones, analytics (r23)](https://github.com/hellomey/turbo/pull/104) — hellomey/turbo · closed
+- [feat(papers): source registry, OCR and queue-based paper pipeline](https://github.com/hellomey/turbo/pull/93) — hellomey/turbo · merged
+- [feat(desk): content tools, bulk actions, notifications, flags and tours](https://github.com/hellomey/turbo/pull/90) — hellomey/turbo · merged
+- [feat(desk): r22 Desk operations](https://github.com/hellomey/turbo/pull/91) — hellomey/turbo · merged
 
 <sub>Contribution counts follow GitHub’s calendar rules and the workflow token’s visibility; they are not a count of every commit ever made. PRs above are the most recently updated public PRs.</sub>
 <!-- LIVE:END -->
