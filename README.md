@@ -31,11 +31,11 @@ I build reliable systems across backend, web, Android, and developer tooling. My
 ## GitHub Activity
 
 <!-- LIVE:START -->
-Updated **2026-12-01 UTC** · updated daily.
+Updated **2026-12-03 UTC** · updated daily.
 
 | Last-year contributions | Commits | Pull requests | Issues | PR reviews |
 | ---: | ---: | ---: | ---: | ---: |
-| 2190 | 1106 | 126 | 2 | 0 |
+| 2449 | 1220 | 151 | 2 | 0 |
 
 ![GitHub contribution history](assets/contributions.svg)
 
@@ -53,11 +53,11 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 **Languages across original repos:** TypeScript (21) · JavaScript (4) · Python (2) · Kotlin (1) · HTML (1) · Vue (1). Counts are repositories, not proficiency.
 
 ### Recent Pull Requests
-- [feat(papers): coverage, descriptive CA/CS, Tamil twins, assignment, add by URL, async runs](https://github.com/hellomey/turbo/pull/105) — hellomey/turbo · open
-- [feat(engagement): nudge planner, push, next action, milestones, analytics (r23)](https://github.com/hellomey/turbo/pull/104) — hellomey/turbo · closed
-- [feat(papers): source registry, OCR and queue-based paper pipeline](https://github.com/hellomey/turbo/pull/93) — hellomey/turbo · merged
-- [feat(desk): content tools, bulk actions, notifications, flags and tours](https://github.com/hellomey/turbo/pull/90) — hellomey/turbo · merged
-- [feat(desk): r22 Desk operations](https://github.com/hellomey/turbo/pull/91) — hellomey/turbo · merged
+- [release: rebuild API with DATABASE\_CA](https://github.com/hellomey/turbo/pull/132) — hellomey/turbo · merged
+- [docs(api): DATABASE\_CA for verified TLS](https://github.com/hellomey/turbo/pull/131) — hellomey/turbo · merged
+- [release: redeploy API with sslmode env](https://github.com/hellomey/turbo/pull/130) — hellomey/turbo · merged
+- [docs(api): sslmode and Vercel rebuild rule](https://github.com/hellomey/turbo/pull/129) — hellomey/turbo · merged
+- [release: sslmode docs, redeploy production](https://github.com/hellomey/turbo/pull/128) — hellomey/turbo · merged
 
 <sub>Contribution counts follow GitHub’s calendar rules and the workflow token’s visibility; they are not a count of every commit ever made. PRs above are the most recently updated public PRs.</sub>
 <!-- LIVE:END -->
