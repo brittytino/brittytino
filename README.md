@@ -31,11 +31,11 @@ I build reliable systems across backend, web, Android, and developer tooling. My
 ## GitHub Activity
 
 <!-- LIVE:START -->
-Updated **2026-12-04 UTC** · updated daily.
+Updated **2026-12-05 UTC** · updated daily.
 
 | Last-year contributions | Commits | Pull requests | Issues | PR reviews |
 | ---: | ---: | ---: | ---: | ---: |
-| 2504 | 1253 | 166 | 2 | 0 |
+| 2674 | 1394 | 194 | 2 | 0 |
 
 ![GitHub contribution history](assets/contributions.svg)
 
@@ -53,11 +53,11 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 **Languages across original repos:** TypeScript (21) · JavaScript (4) · Python (2) · Kotlin (1) · HTML (1) · Vue (1). Counts are repositories, not proficiency.
 
 ### Recent Pull Requests
-- [release: R28 feedback fixes](https://github.com/hellomey/turbo/pull/147) — hellomey/turbo · merged
-- [fix: tester feedback R28](https://github.com/hellomey/turbo/pull/146) — hellomey/turbo · merged
-- [content: priority exam lessons (SQL 028-030)](https://github.com/hellomey/turbo/pull/145) — hellomey/turbo · merged
-- [release: tester feedback fixes (R26)](https://github.com/hellomey/turbo/pull/144) — hellomey/turbo · merged
-- [fix: tester feedback (dark theme, fonts, notifications, passkey, papers)](https://github.com/hellomey/turbo/pull/143) — hellomey/turbo · merged
+- [feat(content): Lit-check questions for TNPSC, TET, TRB, CA, CS and more](https://github.com/hellomey/turbo/pull/175) — hellomey/turbo · open
+- [feat(app): in-app update, Lit for lesson-less topics, follow back in Alerts](https://github.com/hellomey/turbo/pull/174) — hellomey/turbo · merged
+- [release: Study Map fix](https://github.com/hellomey/turbo/pull/173) — hellomey/turbo · merged
+- [fix(study-map): render the Study Map again](https://github.com/hellomey/turbo/pull/172) — hellomey/turbo · merged
+- [release: R32 chat, comment replies, compact Today, cosmetics store, real promo pricing](https://github.com/hellomey/turbo/pull/171) — hellomey/turbo · merged
 
 <sub>Contribution counts follow GitHub’s calendar rules and the workflow token’s visibility; they are not a count of every commit ever made. PRs above are the most recently updated public PRs.</sub>
 <!-- LIVE:END -->
