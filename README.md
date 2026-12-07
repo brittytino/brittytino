@@ -31,11 +31,11 @@ I build reliable systems across backend, web, Android, and developer tooling. My
 ## GitHub Activity
 
 <!-- LIVE:START -->
-Updated **2026-12-06 UTC** · updated daily.
+Updated **2026-12-07 UTC** · updated daily.
 
 | Last-year contributions | Commits | Pull requests | Issues | PR reviews |
 | ---: | ---: | ---: | ---: | ---: |
-| 2698 | 1406 | 206 | 2 | 0 |
+| 2746 | 1424 | 237 | 2 | 0 |
 
 ![GitHub contribution history](assets/contributions.svg)
 
@@ -53,11 +53,11 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 **Languages across original repos:** TypeScript (21) · JavaScript (4) · Python (2) · Kotlin (1) · HTML (1) · Vue (1). Counts are repositories, not proficiency.
 
 ### Recent Pull Requests
-- [chore: sync dev with main (UGC NET content, CI fixes)](https://github.com/hellomey/turbo/pull/187) — hellomey/turbo · open
-- [fix(ci): format papers\_desk\_screen and bump minimatch to 11.0.10](https://github.com/hellomey/turbo/pull/186) — hellomey/turbo · merged
-- [feat(content): UGC NET Paper 2 questions and lessons for all 550 topics (in review), SQL 073 and 074](https://github.com/hellomey/turbo/pull/185) — hellomey/turbo · merged
-- [feat(content): UGC NET syllabus, 55 more Paper 2 subjects (held, in review)](https://github.com/hellomey/turbo/pull/184) — hellomey/turbo · merged
-- [feat(content): UGC NET lessons and Lit questions (in review)](https://github.com/hellomey/turbo/pull/183) — hellomey/turbo · merged
+- [feat(ai): wire the AI guard layer to Postgres, plan limits for doubt help, Desk usage route](https://github.com/hellomey/turbo/pull/218) — hellomey/turbo · open
+- [feat(ai-gateway): guard layer (budgets, timeout, retry, breaker, context cap, usage, cache, abuse)](https://github.com/hellomey/turbo/pull/217) — hellomey/turbo · open
+- [feat(ai-gateway): agent run guard for tool-calling loops](https://github.com/hellomey/turbo/pull/216) — hellomey/turbo · open
+- [fix(features): repair three Flutter tests after the release](https://github.com/hellomey/turbo/pull/215) — hellomey/turbo · merged
+- [release: Lit check fix, Pro upsell, analytics pipeline, security follow-ups, content explanations](https://github.com/hellomey/turbo/pull/214) — hellomey/turbo · merged
 
 <sub>Contribution counts follow GitHub’s calendar rules and the workflow token’s visibility; they are not a count of every commit ever made. PRs above are the most recently updated public PRs.</sub>
 <!-- LIVE:END -->
