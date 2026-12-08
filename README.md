@@ -31,11 +31,11 @@ I build reliable systems across backend, web, Android, and developer tooling. My
 ## GitHub Activity
 
 <!-- LIVE:START -->
-Updated **2026-12-07 UTC** · updated daily.
+Updated **2026-12-08 UTC** · updated daily.
 
 | Last-year contributions | Commits | Pull requests | Issues | PR reviews |
 | ---: | ---: | ---: | ---: | ---: |
-| 2746 | 1424 | 237 | 2 | 0 |
+| 2866 | 1511 | 269 | 2 | 0 |
 
 ![GitHub contribution history](assets/contributions.svg)
 
@@ -53,11 +53,11 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 **Languages across original repos:** TypeScript (21) · JavaScript (4) · Python (2) · Kotlin (1) · HTML (1) · Vue (1). Counts are repositories, not proficiency.
 
 ### Recent Pull Requests
-- [feat(ai): wire the AI guard layer to Postgres, plan limits for doubt help, Desk usage route](https://github.com/hellomey/turbo/pull/218) — hellomey/turbo · open
-- [feat(ai-gateway): guard layer (budgets, timeout, retry, breaker, context cap, usage, cache, abuse)](https://github.com/hellomey/turbo/pull/217) — hellomey/turbo · open
-- [feat(ai-gateway): agent run guard for tool-calling loops](https://github.com/hellomey/turbo/pull/216) — hellomey/turbo · open
-- [fix(features): repair three Flutter tests after the release](https://github.com/hellomey/turbo/pull/215) — hellomey/turbo · merged
-- [release: Lit check fix, Pro upsell, analytics pipeline, security follow-ups, content explanations](https://github.com/hellomey/turbo/pull/214) — hellomey/turbo · merged
+- [feat(growth): earned Pro moments and honest plan framing](https://github.com/hellomey/turbo/pull/249) — hellomey/turbo · open
+- [release: Desk sidebar and staff roles, stricter staff security](https://github.com/hellomey/turbo/pull/250) — hellomey/turbo · open
+- [feat(desk): grouped sidebar, role-based sections, staff onboarding](https://github.com/hellomey/turbo/pull/247) — hellomey/turbo · merged
+- [fix(security): Desk role matrix, ADMIN grant rules, staff lookup by email](https://github.com/hellomey/turbo/pull/248) — hellomey/turbo · merged
+- [feat(db): 082 bulk human-verify SQL for all exams](https://github.com/hellomey/turbo/pull/246) — hellomey/turbo · open
 
 <sub>Contribution counts follow GitHub’s calendar rules and the workflow token’s visibility; they are not a count of every commit ever made. PRs above are the most recently updated public PRs.</sub>
 <!-- LIVE:END -->
