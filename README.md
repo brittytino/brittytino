@@ -31,11 +31,11 @@ I build reliable systems across backend, web, Android, and developer tooling. My
 ## GitHub Activity
 
 <!-- LIVE:START -->
-Updated **2026-12-09 UTC** · updated daily.
+Updated **2026-12-10 UTC** · updated daily.
 
 | Last-year contributions | Commits | Pull requests | Issues | PR reviews |
 | ---: | ---: | ---: | ---: | ---: |
-| 2918 | 1548 | 282 | 2 | 0 |
+| 2944 | 1562 | 287 | 2 | 0 |
 
 ![GitHub contribution history](assets/contributions.svg)
 
@@ -53,11 +53,11 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 **Languages across original repos:** TypeScript (21) · JavaScript (4) · Python (2) · Kotlin (1) · HTML (1) · Vue (1). Counts are repositories, not proficiency.
 
 ### Recent Pull Requests
-- [feat(content): r36 publish official-paper drafts (PYQ Vault)](https://github.com/hellomey/turbo/pull/263) — hellomey/turbo · open
-- [release: study hours up to 15 h, Full Test timer and quality gate, publish-all SQL](https://github.com/hellomey/turbo/pull/262) — hellomey/turbo · merged
-- [fix(exam-hall): full tests get a real clock, a quality gate and a difficulty mix](https://github.com/hellomey/turbo/pull/261) — hellomey/turbo · merged
-- [feat(plan): daily study time up to 15 hours](https://github.com/hellomey/turbo/pull/260) — hellomey/turbo · merged
-- [feat(content): r35 one-paste SQL that publishes all checked content](https://github.com/hellomey/turbo/pull/259) — hellomey/turbo · merged
+- [release: required name and avatar, Expo Challenge before onboarding](https://github.com/hellomey/turbo/pull/268) — hellomey/turbo · merged
+- [feat(app): Expo Challenge before onboarding, post after sign-in for the sticker code](https://github.com/hellomey/turbo/pull/267) — hellomey/turbo · merged
+- [feat(app): required name then avatar after onboarding](https://github.com/hellomey/turbo/pull/266) — hellomey/turbo · merged
+- [release: premium OTP email, hero Try Now, r36/r37 content SQL](https://github.com/hellomey/turbo/pull/265) — hellomey/turbo · merged
+- [feat: premium OTP email template and hero Try Now button](https://github.com/hellomey/turbo/pull/264) — hellomey/turbo · merged
 
 <sub>Contribution counts follow GitHub’s calendar rules and the workflow token’s visibility; they are not a count of every commit ever made. PRs above are the most recently updated public PRs.</sub>
 <!-- LIVE:END -->
