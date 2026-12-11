@@ -31,11 +31,11 @@ I build reliable systems across backend, web, Android, and developer tooling. My
 ## GitHub Activity
 
 <!-- LIVE:START -->
-Updated **2026-12-10 UTC** · updated daily.
+Updated **2026-12-11 UTC** · updated daily.
 
 | Last-year contributions | Commits | Pull requests | Issues | PR reviews |
 | ---: | ---: | ---: | ---: | ---: |
-| 2944 | 1562 | 287 | 2 | 0 |
+| 2950 | 1562 | 287 | 2 | 0 |
 
 ![GitHub contribution history](assets/contributions.svg)
 
