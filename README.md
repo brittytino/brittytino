@@ -31,11 +31,11 @@ I build reliable systems across backend, web, Android, and developer tooling. My
 ## GitHub Activity
 
 <!-- LIVE:START -->
-Updated **2026-12-13 UTC** · updated daily.
+Updated **2026-12-14 UTC** · updated daily.
 
 | Last-year contributions | Commits | Pull requests | Issues | PR reviews |
 | ---: | ---: | ---: | ---: | ---: |
-| 2950 | 1562 | 287 | 2 | 0 |
+| 2930 | 756 | 18 | 2 | 0 |
 
 ![GitHub contribution history](assets/contributions.svg)
 
@@ -53,11 +53,11 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 **Languages across original repos:** TypeScript (21) · JavaScript (4) · Python (2) · Kotlin (1) · HTML (1) · Vue (1). Counts are repositories, not proficiency.
 
 ### Recent Pull Requests
-- [release: required name and avatar, Expo Challenge before onboarding](https://github.com/hellomey/turbo/pull/268) — hellomey/turbo · merged
-- [feat(app): Expo Challenge before onboarding, post after sign-in for the sticker code](https://github.com/hellomey/turbo/pull/267) — hellomey/turbo · merged
-- [feat(app): required name then avatar after onboarding](https://github.com/hellomey/turbo/pull/266) — hellomey/turbo · merged
-- [release: premium OTP email, hero Try Now, r36/r37 content SQL](https://github.com/hellomey/turbo/pull/265) — hellomey/turbo · merged
-- [feat: premium OTP email template and hero Try Now button](https://github.com/hellomey/turbo/pull/264) — hellomey/turbo · merged
+- [fix: add asyncpg driver prefix to a 5-model fallback](https://github.com/brittytino/acpia/pull/6) — brittytino/acpia · merged
+- [feat(windows): rank coding-agent fallback instead of declaring it](https://github.com/BasedHardware/omi/pull/12430) — BasedHardware/omi · closed
+- [chore(clients): suppress unavoidable X509Certificate DN deprecation warnings](https://github.com/AutoMQ/automq/pull/3582) — AutoMQ/automq · closed
+- [Feature/initial portal](https://github.com/brittytino/psg-recruitment-portal/pull/1) — brittytino/psg-recruitment-portal · merged
+- [feat: add evidence sealing support, implement CryptoJS fallback, and update seal certificate generation](https://github.com/brittytino/acpia/pull/5) — brittytino/acpia · merged
 
 <sub>Contribution counts follow GitHub’s calendar rules and the workflow token’s visibility; they are not a count of every commit ever made. PRs above are the most recently updated public PRs.</sub>
 <!-- LIVE:END -->
