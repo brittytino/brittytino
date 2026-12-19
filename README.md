@@ -31,11 +31,11 @@ I build reliable systems across backend, web, Android, and developer tooling. My
 ## GitHub Activity
 
 <!-- LIVE:START -->
-Updated **2026-12-18 UTC** · updated daily.
+Updated **2026-12-19 UTC** · updated daily.
 
 | Last-year contributions | Commits | Pull requests | Issues | PR reviews |
 | ---: | ---: | ---: | ---: | ---: |
-| 2947 | 759 | 18 | 2 | 0 |
+| 2951 | 755 | 19 | 2 | 0 |
 
 ![GitHub contribution history](assets/contributions.svg)
 
@@ -50,14 +50,14 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 | [cyber-sop-assistant](https://github.com/brittytino/cyber-sop-assistant) | A fully local Cybercrime SOP assistant for India, combining a FastAPI backend, React frontend, and Ollama-powered RAG system to provide guidance, resources, and reporting workflows without cloud dependencies. | Python | 4 |
 | [fossa](https://github.com/brittytino/fossa) | FOSSA is a free, 100% open-source, self-hosted AI engineering and code review platform | TypeScript | 2 |
 
-**Languages across original repos:** TypeScript (21) · JavaScript (4) · Python (2) · Kotlin (1) · HTML (1) · Vue (1). Counts are repositories, not proficiency.
+**Languages across original repos:** TypeScript (15) · Python (2) · Kotlin (1) · Vue (1) · JavaScript (1) · Java (1). Counts are repositories, not proficiency.
 
 ### Recent Pull Requests
+- [chore: add license and CI, untrack local db and logs](https://github.com/brittytino/cyber-sop-assistant/pull/2) — brittytino/cyber-sop-assistant · merged
 - [fix: add asyncpg driver prefix to a 5-model fallback](https://github.com/brittytino/acpia/pull/6) — brittytino/acpia · merged
 - [feat(windows): rank coding-agent fallback instead of declaring it](https://github.com/BasedHardware/omi/pull/12430) — BasedHardware/omi · closed
 - [chore(clients): suppress unavoidable X509Certificate DN deprecation warnings](https://github.com/AutoMQ/automq/pull/3582) — AutoMQ/automq · closed
 - [Feature/initial portal](https://github.com/brittytino/psg-recruitment-portal/pull/1) — brittytino/psg-recruitment-portal · merged
-- [feat: add evidence sealing support, implement CryptoJS fallback, and update seal certificate generation](https://github.com/brittytino/acpia/pull/5) — brittytino/acpia · merged
 
 <sub>Contribution counts follow GitHub’s calendar rules and the workflow token’s visibility; they are not a count of every commit ever made. PRs above are the most recently updated public PRs.</sub>
 <!-- LIVE:END -->
