@@ -1,35 +1,52 @@
-# Tino Britty
+<p align="center"><img src="assets/header.svg" alt="brittytino / dev log: build. break. understand." width="100%"></p>
 
-**Backend & Systems Engineer · Postgraduate @ PSG Tech · India**
+# Hey, I'm Tino 👋
 
-I build reliable systems across backend, web, Android, and developer tooling. My focus is on clear interfaces, maintainable architecture, and software that remains understandable as it grows.
+**Full-stack engineer growing into systems architecture and applied AI** · Node · Next.js · Flutter · Python
+Postgraduate (MCA) @ PSG College of Technology, India 🇮🇳
+
+I design software that stays understandable as it grows: clear boundaries, boring infrastructure where it counts, and AI used where it earns its place, never as the source of truth.
 
 [Website](https://tinobritty.me) · [LinkedIn](https://linkedin.com/in/brittytino) · [Email](mailto:brittytino08@gmail.com)
 
 ---
 
-## Engineering Focus
+## 🧭 How I think about architecture
 
-- Backend architecture, distributed systems, and predictable failure handling.
-- Developer tools that improve reliability and reduce maintenance effort.
-- Practical applications for academic, civic, and productivity workflows.
-- Open-source development, documentation, and code quality.
+- **AI produces intelligence, the system of record stays boring.** In [ACPIA](https://github.com/brittytino/acpia), immutable evidence storage is separate from recomputable AI analysis.
+- **Fewer moving parts beat clever ones.** [Placement Readiness](https://github.com/brittytino/placement-readiness) runs a cohort leaderboard on pull requests, Markdown and GitHub Actions: no database, no logins.
+- **Keep sensitive data local when you can.** [Cyber SOP Assistant](https://github.com/brittytino/cyber-sop-assistant) is a RAG system that runs fully on-device with Ollama.
+- **Fail predictably.** Role-based access, background jobs, blue-green deploys and runbooks in the [PSG recruitment portal](https://github.com/brittytino/psg-recruitment-portal).
 
-## Technical Stack
+## 🚀 Flagship work
 
-**Languages:** Java · TypeScript · Kotlin · Python  
-**Backend & Infrastructure:** PostgreSQL · Kafka · Docker  
-**Web & Mobile:** Next.js · Android · Flutter
+| Project | What it is | Built with |
+| :--- | :--- | :--- |
+| [**PSGMX**](https://github.com/brittytino/psgmx) | Placement and academic platform used by a real cohort: web and mobile, role-based access, real-time sync | Flutter · Next.js · Supabase · PostgreSQL |
+| [**ACPIA**](https://github.com/brittytino/acpia) | Agentic investigation assistant with sealed, tamper-evident evidence handling | TypeScript · Python · microservices |
+| [**Cyber SOP Assistant**](https://github.com/brittytino/cyber-sop-assistant) | Local-first RAG assistant that guides cybercrime reporting workflows | FastAPI · React · Ollama |
+| [**PodLink**](https://github.com/brittytino/podlink) | Small accountability pods with real-time chat, streaks and AI-assisted moderation | Next.js · Socket.IO · PostgreSQL |
+| [**Placement Readiness**](https://github.com/brittytino/placement-readiness) | Transparent leaderboard driven entirely by Git: PRs in, Markdown out | Next.js · GitHub Actions |
+| [**t_launcher**](https://github.com/brittytino/t_launcher) | Minimal Android launcher designed to reduce distraction | Kotlin · Jetpack Compose |
 
-## Selected Projects
+Also: [rescuee](https://www.npmjs.com/package/rescuee) (TypeScript error-handling and validation toolkit on npm) · [Zerly](https://github.com/brittytino/zerly) (VS Code extension that maps and explains codebases) · [LLM gateway](https://github.com/brittytino/openllm) (GitHub sign-in, personal API keys, proxy to OpenRouter).
 
-- **[PSGMX](https://github.com/brittytino/psgmx)** — Placement portal with role-based access and real-time data synchronisation.
-- **[t_launcher](https://github.com/brittytino/t_launcher)** — Minimal Android launcher designed to reduce distraction.
-- **[PodLink](https://github.com/brittytino/podlink)** — Accountability groups with real-time communication and progress tracking.
-- **[rescuee](https://www.npmjs.com/package/rescuee)** — TypeScript toolkit for runtime validation and structured error handling.
+## 🧰 Toolbox
 
-## GitHub Activity
+**Languages** TypeScript · Dart · Python · Kotlin
+**Web and mobile** Next.js · React · Node.js · Flutter · Android (Jetpack Compose)
+**Data and infra** PostgreSQL · Supabase · Redis · Docker · GitHub Actions
+**AI** RAG · agents · local models (Ollama) · LLM gateways
 
+## 🎯 Currently
+
+- Building toward a CTO-level skill set: system design, AI evaluation and shipping products people use.
+- Writing architecture decision records for my flagship repos.
+- Open to engineering roles and interesting collaborations.
+
+---
+
+## 📊 Live activity
 <!-- LIVE:START -->
 Updated **2026-12-19 UTC** · updated daily.
 
@@ -62,7 +79,7 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 <sub>Contribution counts follow GitHub’s calendar rules and the workflow token’s visibility; they are not a count of every commit ever made. PRs above are the most recently updated public PRs.</sub>
 <!-- LIVE:END -->
 
-## Writing
+## ✍️ Writing
 
 - [PSGMX: Building a Real-Time Placement Portal](https://www.tinobritty.me/blog/psgmx-placement-app)
 - [Podlink Case Study: Accountability Through Small Pods](https://www.tinobritty.me/blog/podlink-case-study)
@@ -71,6 +88,5 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 
 ---
 
-> Readable code scales better than clever code.
-
-<sub>Activity and repository data are updated automatically each day. [Automation details](AUTOMATION.md)</sub>
+<p align="center"><i>If it works, there was a reason. If it doesn't, the reason will be found.</i></p>
+<p align="center"><sub>Activity and repository data refresh automatically every day. <a href="AUTOMATION.md">How it works</a></sub></p>
