@@ -48,11 +48,11 @@ Also: [rescuee](https://www.npmjs.com/package/rescuee) (TypeScript error-handlin
 
 ## 📊 Live activity
 <!-- LIVE:START -->
-Updated **2026-12-19 UTC** · updated daily.
+Updated **2026-12-20 UTC** · updated daily.
 
 | Last-year contributions | Commits | Pull requests | Issues | PR reviews |
 | ---: | ---: | ---: | ---: | ---: |
-| 2951 | 755 | 19 | 2 | 0 |
+| 2967 | 954 | 43 | 2 | 0 |
 
 ![GitHub contribution history](assets/contributions.svg)
 
@@ -61,20 +61,20 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 
 | Project | Description | Language | Stars |
 | :--- | :--- | :--- | ---: |
-| [psgmx](https://github.com/brittytino/psgmx) | High-performance placement portal featuring role-based access control, PostgreSQL real-time sync, and automated analytics. Powered by Flutter, Supabase, and Dart. | TypeScript | 20 |
-| [t\_launcher](https://github.com/brittytino/t_launcher) | Minimal Android launcher for focus and productivity | Kotlin | 8 |
-| [podlink](https://github.com/brittytino/podlink) | PodLink: small accountability pods with real-time chat, streaks, crisis tools, and AI-assisted moderation/matching | TypeScript | 6 |
-| [cyber-sop-assistant](https://github.com/brittytino/cyber-sop-assistant) | A fully local Cybercrime SOP assistant for India, combining a FastAPI backend, React frontend, and Ollama-powered RAG system to provide guidance, resources, and reporting workflows without cloud dependencies. | Python | 4 |
-| [fossa](https://github.com/brittytino/fossa) | FOSSA is a free, 100% open-source, self-hosted AI engineering and code review platform | TypeScript | 2 |
+| [psgmx-placement-platform](https://github.com/brittytino/psgmx-placement-platform) | High-performance placement portal featuring role-based access control, PostgreSQL real-time sync, and automated analytics. Powered by Flutter, Supabase, and Dart. | TypeScript | 20 |
+| [minimal-android-launcher](https://github.com/brittytino/minimal-android-launcher) | Minimal Android launcher for focus and productivity | Kotlin | 8 |
+| [podlink-accountability-pods](https://github.com/brittytino/podlink-accountability-pods) | PodLink: small accountability pods with real-time chat, streaks, crisis tools, and AI-assisted moderation/matching | TypeScript | 6 |
+| [cybercrime-sop-rag-assistant](https://github.com/brittytino/cybercrime-sop-rag-assistant) | A fully local Cybercrime SOP assistant for India, combining a FastAPI backend, React frontend, and Ollama-powered RAG system to provide guidance, resources, and reporting workflows without cloud dependencies. | Python | 4 |
+| [fossa](https://github.com/brittytino/fossa) | Self-hosted AI code review platform. Fork of Kodus AI (AGPL-3.0), rebranded and maintained here. | TypeScript | 2 |
 
-**Languages across original repos:** TypeScript (15) · Python (2) · Kotlin (1) · Vue (1) · JavaScript (1) · Java (1). Counts are repositories, not proficiency.
+**Languages across original repos:** TypeScript (15) · Python (4) · JavaScript (2) · Kotlin (1) · Vue (1). Counts are repositories, not proficiency.
 
 ### Recent Pull Requests
-- [chore: add license and CI, untrack local db and logs](https://github.com/brittytino/cyber-sop-assistant/pull/2) — brittytino/cyber-sop-assistant · merged
-- [fix: add asyncpg driver prefix to a 5-model fallback](https://github.com/brittytino/acpia/pull/6) — brittytino/acpia · merged
-- [feat(windows): rank coding-agent fallback instead of declaring it](https://github.com/BasedHardware/omi/pull/12430) — BasedHardware/omi · closed
-- [chore(clients): suppress unavoidable X509Certificate DN deprecation warnings](https://github.com/AutoMQ/automq/pull/3582) — AutoMQ/automq · closed
-- [Feature/initial portal](https://github.com/brittytino/psg-recruitment-portal/pull/1) — brittytino/psg-recruitment-portal · merged
+- [fix: postinstall must not run prisma db push](https://github.com/brittytino/llm-gateway-nextjs/pull/18) — brittytino/llm-gateway-nextjs · merged
+- [fix(ci): make lint, typecheck, test and build pass](https://github.com/brittytino/HIGGS/pull/3) — brittytino/HIGGS · merged
+- [fix(ci): info-level deprecations should not block the Firebase deploy](https://github.com/brittytino/psgmx-placement-platform/pull/19) — brittytino/psgmx-placement-platform · merged
+- [fix(security): authenticate the socket server and protect /emit](https://github.com/brittytino/podlink-accountability-pods/pull/7) — brittytino/podlink-accountability-pods · merged
+- [docs: add verified-behaviour test listing](https://github.com/brittytino/kafka-consumer-retry-dlq-typescript/pull/2) — brittytino/kafka-consumer-retry-dlq-typescript · merged
 
 <sub>Contribution counts follow GitHub’s calendar rules and the workflow token’s visibility; they are not a count of every commit ever made. PRs above are the most recently updated public PRs.</sub>
 <!-- LIVE:END -->
