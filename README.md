@@ -13,23 +13,23 @@ I design software that stays understandable as it grows: clear boundaries, borin
 
 ## 🧭 How I think about architecture
 
-- **AI produces intelligence, the system of record stays boring.** In [ACPIA](https://github.com/brittytino/acpia), immutable evidence storage is separate from recomputable AI analysis.
-- **Fewer moving parts beat clever ones.** [Placement Readiness](https://github.com/brittytino/placement-readiness) runs a cohort leaderboard on pull requests, Markdown and GitHub Actions: no database, no logins.
-- **Keep sensitive data local when you can.** [Cyber SOP Assistant](https://github.com/brittytino/cyber-sop-assistant) is a RAG system that runs fully on-device with Ollama.
+- **AI produces intelligence, the system of record stays boring.** In [ACPIA](https://github.com/brittytino/chain-of-custody-forensics-platform), immutable evidence storage is separate from recomputable AI analysis.
+- **Fewer moving parts beat clever ones.** [Placement Readiness](https://github.com/brittytino/github-placement-leaderboard) runs a cohort leaderboard on pull requests, Markdown and GitHub Actions: no database, no logins.
+- **Keep sensitive data local when you can.** [Cyber SOP Assistant](https://github.com/brittytino/cybercrime-sop-rag-assistant) is a RAG system that runs fully on-device with Ollama.
 - **Fail predictably.** Role-based access, background jobs, blue-green deploys and runbooks in the [PSG recruitment portal](https://github.com/brittytino/psg-recruitment-portal).
 
 ## 🚀 Flagship work
 
 | Project | What it is | Built with |
 | :--- | :--- | :--- |
-| [**PSGMX**](https://github.com/brittytino/psgmx) | Placement and academic platform used by a real cohort: web and mobile, role-based access, real-time sync | Flutter · Next.js · Supabase · PostgreSQL |
-| [**ACPIA**](https://github.com/brittytino/acpia) | Agentic investigation assistant with sealed, tamper-evident evidence handling | TypeScript · Python · microservices |
-| [**Cyber SOP Assistant**](https://github.com/brittytino/cyber-sop-assistant) | Local-first RAG assistant that guides cybercrime reporting workflows | FastAPI · React · Ollama |
-| [**PodLink**](https://github.com/brittytino/podlink) | Small accountability pods with real-time chat, streaks and AI-assisted moderation | Next.js · Socket.IO · PostgreSQL |
-| [**Placement Readiness**](https://github.com/brittytino/placement-readiness) | Transparent leaderboard driven entirely by Git: PRs in, Markdown out | Next.js · GitHub Actions |
-| [**t_launcher**](https://github.com/brittytino/t_launcher) | Minimal Android launcher designed to reduce distraction | Kotlin · Jetpack Compose |
+| [**PSGMX**](https://github.com/brittytino/psgmx-placement-platform) | Placement and academic platform used by a real cohort: web and mobile, role-based access, real-time sync | Flutter · Next.js · Supabase · PostgreSQL |
+| [**ACPIA**](https://github.com/brittytino/chain-of-custody-forensics-platform) | Agentic investigation assistant with sealed, tamper-evident evidence handling | TypeScript · Python · microservices |
+| [**Cyber SOP Assistant**](https://github.com/brittytino/cybercrime-sop-rag-assistant) | Local-first RAG assistant that guides cybercrime reporting workflows | FastAPI · React · Ollama |
+| [**PodLink**](https://github.com/brittytino/podlink-accountability-pods) | Small accountability pods with real-time chat, streaks and AI-assisted moderation | Next.js · Socket.IO · PostgreSQL |
+| [**Placement Readiness**](https://github.com/brittytino/github-placement-leaderboard) | Transparent leaderboard driven entirely by Git: PRs in, Markdown out | Next.js · GitHub Actions |
+| [**t_launcher**](https://github.com/brittytino/minimal-android-launcher) | Minimal Android launcher designed to reduce distraction | Kotlin · Jetpack Compose |
 
-Also: [rescuee](https://www.npmjs.com/package/rescuee) (TypeScript error-handling and validation toolkit on npm) · [Zerly](https://github.com/brittytino/zerly) (VS Code extension that maps and explains codebases) · [LLM gateway](https://github.com/brittytino/openllm) (GitHub sign-in, personal API keys, proxy to OpenRouter).
+Also: [rescuee](https://www.npmjs.com/package/rescuee) (TypeScript error-handling and validation toolkit on npm) · [Zerly](https://github.com/brittytino/zerly-ai-code-architecture-vscode) (VS Code extension that maps and explains codebases) · [LLM gateway](https://github.com/brittytino/llm-gateway-nextjs) (GitHub sign-in, personal API keys, proxy to OpenRouter).
 
 ## 🧰 Toolbox
 
