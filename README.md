@@ -7,7 +7,7 @@ Postgraduate (MCA) @ PSG College of Technology, India 🇮🇳
 
 I design software that stays understandable as it grows: clear boundaries, boring infrastructure where it counts, and AI used where it earns its place, never as the source of truth.
 
-[Website](https://tinobritty.me) · [LinkedIn](https://linkedin.com/in/brittytino) · [Email](mailto:brittytino08@gmail.com)
+[Website](https://tinobritty.in) · [LinkedIn](https://linkedin.com/in/brittytino) · [Email](mailto:brittytino08@gmail.com)
 
 ---
 
@@ -89,10 +89,10 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 
 ## ✍️ Writing
 
-- [PSGMX: Building a Real-Time Placement Portal](https://www.tinobritty.me/blog/psgmx-placement-app)
-- [Podlink Case Study: Accountability Through Small Pods](https://www.tinobritty.me/blog/podlink-case-study)
-- [Digitizing Government SOP Workflows](https://www.tinobritty.me/blog/government-sop-digitization)
-- [t_launcher: Designing a Minimal Android Launcher](https://www.tinobritty.me/blog/t-launcher)
+- [PSGMX: Building a Real-Time Placement Portal](https://www.tinobritty.in/blog/psgmx-placement-app)
+- [Podlink Case Study: Accountability Through Small Pods](https://www.tinobritty.in/blog/podlink-case-study)
+- [Digitizing Government SOP Workflows](https://www.tinobritty.in/blog/government-sop-digitization)
+- [t_launcher: Designing a Minimal Android Launcher](https://www.tinobritty.in/blog/t-launcher)
 
 ---
 
