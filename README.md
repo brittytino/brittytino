@@ -31,17 +31,23 @@ I design software that stays understandable as it grows: clear boundaries, borin
 
 Also: [rescuee](https://www.npmjs.com/package/rescuee) (TypeScript error-handling and validation toolkit on npm) · [Zerly](https://github.com/brittytino/zerly-ai-code-architecture-vscode) (VS Code extension that maps and explains codebases) · [LLM gateway](https://github.com/brittytino/llm-gateway-nextjs) (GitHub sign-in, personal API keys, proxy to OpenRouter).
 
+## 🤝 Team and open source
+
+- **Product team work.** I review and merge pull requests on private product repositories at [infinitica-org](https://github.com/infinitica-org): CI with branch protection, migration-order checks, release promotion across dev, QA and stage, and audit trails. The code is private; GitHub shows the activity on my profile as anonymised counts.
+- **Open source.** Merged performance and correctness fixes into [AutoMQ](https://github.com/AutoMQ/automq) (cloud-native Kafka, 10k+ stars): [#3112](https://github.com/AutoMQ/automq/pull/3112) and [#2925](https://github.com/AutoMQ/automq/pull/2925).
+- **My own repos are held to the same bar.** Flagships have CI, tests and written [architecture decision records](https://github.com/brittytino/podlink-accountability-pods/blob/main/docs/ARCHITECTURE.md), including the known gaps. When I find a security flaw in my own code I fix it in the open, as with [socket authentication in PodLink](https://github.com/brittytino/podlink-accountability-pods/pull/7).
+
 ## 🧰 Toolbox
 
 **Languages** TypeScript · Dart · Python · Kotlin
 **Web and mobile** Next.js · React · Node.js · Flutter · Android (Jetpack Compose)
-**Data and infra** PostgreSQL · Supabase · Redis · Docker · GitHub Actions
-**AI** RAG · agents · local models (Ollama) · LLM gateways
+**Data and infra** PostgreSQL · Supabase · Redis · Kafka · Docker · GitHub Actions · Turborepo
+**AI** RAG · agents · local models (Ollama) · LLM gateways · evaluation
 
 ## 🎯 Currently
 
-- Building toward a CTO-level skill set: system design, AI evaluation and shipping products people use.
-- Writing architecture decision records for my flagship repos.
+- Deepening system design and AI evaluation: measuring retrieval quality instead of guessing at it.
+- Hardening what I ship: authentication, secrets hygiene, tests and CI before new features.
 - Open to engineering roles and interesting collaborations.
 
 ---
@@ -50,9 +56,11 @@ Also: [rescuee](https://www.npmjs.com/package/rescuee) (TypeScript error-handlin
 <!-- LIVE:START -->
 Updated **2026-12-20 UTC** · updated daily.
 
-| Last-year contributions | Commits | Pull requests | Issues | PR reviews |
-| ---: | ---: | ---: | ---: | ---: |
-| 2967 | 954 | 43 | 2 | 0 |
+| Public contributions (12 mo) | Public repositories | Stars earned | PRs merged into other projects |
+| ---: | ---: | ---: | ---: |
+| 3212 | 23 | 47 | 9 |
+
+Private team work, including code review on product repositories, is not visible to this workflow. GitHub shows it on my profile as anonymised counts.
 
 ![GitHub contribution history](assets/contributions.svg)
 
@@ -76,7 +84,7 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 - [fix(security): authenticate the socket server and protect /emit](https://github.com/brittytino/podlink-accountability-pods/pull/7) — brittytino/podlink-accountability-pods · merged
 - [docs: add verified-behaviour test listing](https://github.com/brittytino/kafka-consumer-retry-dlq-typescript/pull/2) — brittytino/kafka-consumer-retry-dlq-typescript · merged
 
-<sub>Contribution counts follow GitHub’s calendar rules and the workflow token’s visibility; they are not a count of every commit ever made. PRs above are the most recently updated public PRs.</sub>
+<sub>Numbers cover public activity only and follow the workflow token’s visibility. PRs above are the most recently updated public PRs.</sub>
 <!-- LIVE:END -->
 
 ## ✍️ Writing

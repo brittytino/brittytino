@@ -26,6 +26,8 @@ const query = `query($login:String!){user(login:$login){contributionsCollection{
 const result = await api('graphql', { query, variables: { login } });
 const c = result.data.user.contributionsCollection;
 const calendar = c.contributionCalendar;
+const upstream = await api(`search/issues?q=${encodeURIComponent(`is:pr is:merged is:public author:${login} -user:${login}`)}&per_page=1`);
+const totalStars = originals.reduce((n, r) => n + r.stargazers_count, 0);
 const prs = await api(`search/issues?q=${encodeURIComponent(`is:pr is:public author:${login}`)}&sort=updated&order=desc&per_page=5`);
 if (prs.incomplete_results) throw new Error('Incomplete PR search; retaining previous profile');
 const colors = { NONE:'#23283a', FIRST_QUARTILE:'#0e4429', SECOND_QUARTILE:'#006d32', THIRD_QUARTILE:'#26a641', FOURTH_QUARTILE:'#39d353' };
@@ -37,9 +39,11 @@ for (const r of originals) if (r.language) languages.set(r.language, (languages.
 const live = [
   `Updated **${new Date().toISOString().slice(0,10)} UTC** · updated daily.`,
   '',
-  '| Last-year contributions | Commits | Pull requests | Issues | PR reviews |',
-  '| ---: | ---: | ---: | ---: | ---: |',
-  `| ${calendar.totalContributions} | ${c.totalCommitContributions} | ${c.totalPullRequestContributions} | ${c.totalIssueContributions} | ${c.totalPullRequestReviewContributions} |`,
+  '| Public contributions (12 mo) | Public repositories | Stars earned | PRs merged into other projects |',
+  '| ---: | ---: | ---: | ---: |',
+  `| ${calendar.totalContributions} | ${originals.length} | ${totalStars} | ${upstream.total_count} |`,
+  '',
+  'Private team work, including code review on product repositories, is not visible to this workflow. GitHub shows it on my profile as anonymised counts.',
   '',
   '![GitHub contribution history](assets/contributions.svg)',
   '',
@@ -56,7 +60,7 @@ const live = [
   ...prs.items.map(p => `- [${escape(p.title)}](${p.html_url}) — ${escape(p.repository_url.split('/').slice(-2).join('/'))} · ${p.pull_request?.merged_at ? 'merged' : p.state}`),
   ...(prs.items.length ? [] : ['No public pull requests found yet.']),
   '',
-  '<sub>Contribution counts follow GitHub’s calendar rules and the workflow token’s visibility; they are not a count of every commit ever made. PRs above are the most recently updated public PRs.</sub>'
+  '<sub>Numbers cover public activity only and follow the workflow token’s visibility. PRs above are the most recently updated public PRs.</sub>'
 ].join('\n');
 const path = 'README.md';
 const readme = await readFile(path, 'utf8');
