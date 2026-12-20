@@ -58,7 +58,7 @@ Updated **2026-12-20 UTC** · updated daily.
 
 | Public contributions (12 mo) | Public repositories | Stars earned | PRs merged into other projects |
 | ---: | ---: | ---: | ---: |
-| 3212 | 23 | 47 | 9 |
+| 1262 | 23 | 47 | 9 |
 
 Private team work, including code review on product repositories, is not visible to this workflow. GitHub shows it on my profile as anonymised counts.
 
