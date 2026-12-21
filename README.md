@@ -54,11 +54,11 @@ Also: [rescuee](https://www.npmjs.com/package/rescuee) (TypeScript error-handlin
 
 ## 📊 Live activity
 <!-- LIVE:START -->
-Updated **2026-12-20 UTC** · updated daily.
+Updated **2026-12-21 UTC** · updated daily.
 
 | Public contributions (12 mo) | Public repositories | Stars earned | PRs merged into other projects |
 | ---: | ---: | ---: | ---: |
-| 1262 | 23 | 47 | 9 |
+| 3237 | 27 | 47 | 9 |
 
 Private team work, including code review on product repositories, is not visible to this workflow. GitHub shows it on my profile as anonymised counts.
 
@@ -69,20 +69,20 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 
 | Project | Description | Language | Stars |
 | :--- | :--- | :--- | ---: |
-| [psgmx-placement-platform](https://github.com/brittytino/psgmx-placement-platform) | High-performance placement portal featuring role-based access control, PostgreSQL real-time sync, and automated analytics. Powered by Flutter, Supabase, and Dart. | TypeScript | 20 |
-| [minimal-android-launcher](https://github.com/brittytino/minimal-android-launcher) | Minimal Android launcher for focus and productivity | Kotlin | 8 |
-| [podlink-accountability-pods](https://github.com/brittytino/podlink-accountability-pods) | PodLink: small accountability pods with real-time chat, streaks, crisis tools, and AI-assisted moderation/matching | TypeScript | 6 |
+| [psgmx-placement-platform](https://github.com/brittytino/psgmx-placement-platform) | Placement and academic platform for a real college cohort: Flutter app and Next.js web, role-based access, PostgreSQL row-level security and real-time sync on Supabase. | TypeScript | 20 |
+| [minimal-android-launcher](https://github.com/brittytino/minimal-android-launcher) | Minimal Android launcher built with Kotlin and Jetpack Compose to reduce distraction and screen time. | Kotlin | 8 |
+| [podlink-accountability-pods](https://github.com/brittytino/podlink-accountability-pods) | Small accountability pods with real-time chat, streaks, crisis tools and AI-assisted moderation and matching. Next.js, Socket.IO, Prisma, PostgreSQL. | TypeScript | 6 |
 | [cybercrime-sop-rag-assistant](https://github.com/brittytino/cybercrime-sop-rag-assistant) | A fully local Cybercrime SOP assistant for India, combining a FastAPI backend, React frontend, and Ollama-powered RAG system to provide guidance, resources, and reporting workflows without cloud dependencies. | Python | 4 |
 | [fossa](https://github.com/brittytino/fossa) | Self-hosted AI code review platform. Fork of Kodus AI (AGPL-3.0), rebranded and maintained here. | TypeScript | 2 |
 
-**Languages across original repos:** TypeScript (15) · Python (4) · JavaScript (2) · Kotlin (1) · Vue (1). Counts are repositories, not proficiency.
+**Languages across original repos:** TypeScript (18) · Python (5) · JavaScript (2) · Kotlin (1) · Vue (1). Counts are repositories, not proficiency.
 
 ### Recent Pull Requests
-- [fix: postinstall must not run prisma db push](https://github.com/brittytino/llm-gateway-nextjs/pull/18) — brittytino/llm-gateway-nextjs · merged
-- [fix(ci): make lint, typecheck, test and build pass](https://github.com/brittytino/HIGGS/pull/3) — brittytino/HIGGS · merged
-- [fix(ci): info-level deprecations should not block the Firebase deploy](https://github.com/brittytino/psgmx-placement-platform/pull/19) — brittytino/psgmx-placement-platform · merged
-- [fix(security): authenticate the socket server and protect /emit](https://github.com/brittytino/podlink-accountability-pods/pull/7) — brittytino/podlink-accountability-pods · merged
-- [docs: add verified-behaviour test listing](https://github.com/brittytino/kafka-consumer-retry-dlq-typescript/pull/2) — brittytino/kafka-consumer-retry-dlq-typescript · merged
+- [fix(deps): resolve high and critical audit findings](https://github.com/brittytino/exam-prep-graph-ranking-engine/pull/4) — brittytino/exam-prep-graph-ranking-engine · merged
+- [chore: move from tinobritty.me to tinobritty.in](https://github.com/brittytino/minimal-android-launcher/pull/20) — brittytino/minimal-android-launcher · merged
+- [chore: move from tinobritty.me to tinobritty.in](https://github.com/brittytino/ctf-competition-platform/pull/17) — brittytino/ctf-competition-platform · merged
+- [chore: move from tinobritty.me to tinobritty.in](https://github.com/brittytino/developer-hiring-portal-github-signals/pull/18) — brittytino/developer-hiring-portal-github-signals · merged
+- [chore: move from tinobritty.me to tinobritty.in](https://github.com/brittytino/github-portfolio-generator/pull/16) — brittytino/github-portfolio-generator · merged
 
 <sub>Numbers cover public activity only and follow the workflow token’s visibility. PRs above are the most recently updated public PRs.</sub>
 <!-- LIVE:END -->
