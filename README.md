@@ -54,11 +54,11 @@ Also: [rescuee](https://www.npmjs.com/package/rescuee) (TypeScript error-handlin
 
 ## 📊 Live activity
 <!-- LIVE:START -->
-Updated **2026-12-21 UTC** · updated daily.
+Updated **2026-12-22 UTC** · updated daily.
 
 | Public contributions (12 mo) | Public repositories | Stars earned | PRs merged into other projects |
 | ---: | ---: | ---: | ---: |
-| 3237 | 27 | 47 | 9 |
+| 3345 | 28 | 47 | 9 |
 
 Private team work, including code review on product repositories, is not visible to this workflow. GitHub shows it on my profile as anonymised counts.
 
@@ -75,7 +75,7 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 | [cybercrime-sop-rag-assistant](https://github.com/brittytino/cybercrime-sop-rag-assistant) | A fully local Cybercrime SOP assistant for India, combining a FastAPI backend, React frontend, and Ollama-powered RAG system to provide guidance, resources, and reporting workflows without cloud dependencies. | Python | 4 |
 | [fossa](https://github.com/brittytino/fossa) | Self-hosted AI code review platform. Fork of Kodus AI (AGPL-3.0), rebranded and maintained here. | TypeScript | 2 |
 
-**Languages across original repos:** TypeScript (18) · Python (5) · JavaScript (2) · Kotlin (1) · Vue (1). Counts are repositories, not proficiency.
+**Languages across original repos:** TypeScript (18) · Python (5) · JavaScript (2) · Kotlin (1) · Vue (1) · Go (1). Counts are repositories, not proficiency.
 
 ### Recent Pull Requests
 - [fix(deps): resolve high and critical audit findings](https://github.com/brittytino/exam-prep-graph-ranking-engine/pull/4) — brittytino/exam-prep-graph-ranking-engine · merged
