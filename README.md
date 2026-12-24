@@ -54,11 +54,11 @@ Also: [rescuee](https://www.npmjs.com/package/rescuee) (TypeScript error-handlin
 
 ## 📊 Live activity
 <!-- LIVE:START -->
-Updated **2026-12-23 UTC** · updated daily.
+Updated **2026-12-24 UTC** · updated daily.
 
 | Public contributions (12 mo) | Public repositories | Stars earned | PRs merged into other projects |
 | ---: | ---: | ---: | ---: |
-| 3410 | 28 | 47 | 11 |
+| 3448 | 28 | 47 | 12 |
 
 Private team work, including code review on product repositories, is not visible to this workflow. GitHub shows it on my profile as anonymised counts.
 
@@ -78,11 +78,11 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 **Languages across original repos:** TypeScript (18) · Python (5) · JavaScript (2) · Kotlin (1) · Vue (1) · Go (1). Counts are repositories, not proficiency.
 
 ### Recent Pull Requests
+- [release: retire Expo Challenge, tidy onboarding, API production checklist](https://github.com/heymey-technologies/turbo/pull/4) — heymey-technologies/turbo · open
+- [feat: retire the Expo Challenge and tidy welcome and sign-up](https://github.com/heymey-technologies/turbo/pull/3) — heymey-technologies/turbo · merged
 - [docs(api): production variables checklist (triggers API rebuild)](https://github.com/heymey-technologies/turbo/pull/2) — heymey-technologies/turbo · merged
 - [chore: stop tracking graph.json; register workflows on main](https://github.com/heymey-technologies/turbo/pull/1) — heymey-technologies/turbo · merged
 - [fix(deps): resolve high and critical audit findings](https://github.com/brittytino/exam-prep-graph-ranking-engine/pull/4) — brittytino/exam-prep-graph-ranking-engine · merged
-- [chore: move from tinobritty.me to tinobritty.in](https://github.com/brittytino/minimal-android-launcher/pull/20) — brittytino/minimal-android-launcher · merged
-- [chore: move from tinobritty.me to tinobritty.in](https://github.com/brittytino/ctf-competition-platform/pull/17) — brittytino/ctf-competition-platform · merged
 
 <sub>Numbers cover public activity only and follow the workflow token’s visibility. PRs above are the most recently updated public PRs.</sub>
 <!-- LIVE:END -->
