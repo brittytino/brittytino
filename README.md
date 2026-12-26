@@ -54,11 +54,11 @@ Also: [rescuee](https://www.npmjs.com/package/rescuee) (TypeScript error-handlin
 
 ## 📊 Live activity
 <!-- LIVE:START -->
-Updated **2026-12-25 UTC** · updated daily.
+Updated **2026-12-26 UTC** · updated daily.
 
 | Public contributions (12 mo) | Public repositories | Stars earned | PRs merged into other projects |
 | ---: | ---: | ---: | ---: |
-| 3491 | 28 | 49 | 12 |
+| 3511 | 28 | 49 | 12 |
 
 Private team work, including code review on product repositories, is not visible to this workflow. GitHub shows it on my profile as anonymised counts.
 
@@ -78,11 +78,11 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 **Languages across original repos:** TypeScript (18) · Python (5) · JavaScript (2) · Kotlin (1) · Go (1) · Vue (1). Counts are repositories, not proficiency.
 
 ### Recent Pull Requests
+- [Rename the product to Playfolio](https://github.com/brittytino/github-portfolio-generator/pull/20) — brittytino/github-portfolio-generator · merged
+- [Add six playable templates, a new logo and a new home page](https://github.com/brittytino/github-portfolio-generator/pull/19) — brittytino/github-portfolio-generator · merged
+- [Add six gamified templates, cut Vercel usage, new README](https://github.com/brittytino/github-portfolio-generator/pull/18) — brittytino/github-portfolio-generator · merged
+- [Add playable and illustrated templates, plus a full feature and security upgrade](https://github.com/brittytino/github-portfolio-generator/pull/17) — brittytino/github-portfolio-generator · merged
 - [Remove the old Vercel site and prepare for a fresh deployment](https://github.com/brittytino/podlink-accountability-pods/pull/43) — brittytino/podlink-accountability-pods · merged
-- [Rebuild PodLink for everyone, and for self-hosting](https://github.com/brittytino/podlink-accountability-pods/pull/36) — brittytino/podlink-accountability-pods · merged
-- [release: retire Expo Challenge, tidy onboarding, API production checklist](https://github.com/heymey-technologies/turbo/pull/4) — heymey-technologies/turbo · open
-- [feat: retire the Expo Challenge and tidy welcome and sign-up](https://github.com/heymey-technologies/turbo/pull/3) — heymey-technologies/turbo · merged
-- [docs(api): production variables checklist (triggers API rebuild)](https://github.com/heymey-technologies/turbo/pull/2) — heymey-technologies/turbo · merged
 
 <sub>Numbers cover public activity only and follow the workflow token’s visibility. PRs above are the most recently updated public PRs.</sub>
 <!-- LIVE:END -->
