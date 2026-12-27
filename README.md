@@ -22,12 +22,12 @@ I design software that stays understandable as it grows: clear boundaries, borin
 
 | Project | What it is | Built with |
 | :--- | :--- | :--- |
-| [**PSGMX**](https://github.com/brittytino/psgmx-placement-platform) | Placement and academic platform used by a real cohort: web and mobile, role-based access, real-time sync | Flutter · Next.js · Supabase · PostgreSQL |
+| [**PSGMX**](https://github.com/brittytino/psgmx-placement-platform) | Self-hosted placement platform used by a real cohort: company visits, resumes, mock interviews and exams | Next.js · Supabase · PostgreSQL |
 | [**ACPIA**](https://github.com/brittytino/chain-of-custody-forensics-platform) | Agentic investigation assistant with sealed, tamper-evident evidence handling | TypeScript · Python · microservices |
 | [**Cyber SOP Assistant**](https://github.com/brittytino/cybercrime-sop-rag-assistant) | Local-first RAG assistant that guides cybercrime reporting workflows | FastAPI · React · Ollama |
 | [**PodLink**](https://github.com/brittytino/podlink-accountability-pods) | Small accountability pods with real-time chat, streaks and AI-assisted moderation | Next.js · Socket.IO · PostgreSQL |
 | [**ChallengeKit**](https://github.com/brittytino/challengekit-coding-challenge-platform) | Coding challenges from one repo: auto-graded pull requests and a leaderboard you can replay | Next.js · GitHub Actions |
-| [**t_launcher**](https://github.com/brittytino/minimal-android-launcher) | Minimal Android launcher designed to reduce distraction | Kotlin · Jetpack Compose |
+| [**t_launcher**](https://github.com/brittytino/minimal-android-launcher) | Strict Android launcher that rewards staying off your phone | Kotlin · Jetpack Compose |
 
 Also: [rescuee](https://www.npmjs.com/package/rescuee) (TypeScript error-handling and validation toolkit on npm) · [Zerly](https://github.com/brittytino/zerly-ai-code-architecture-vscode) (VS Code extension that maps and explains codebases) · [LLM gateway](https://github.com/brittytino/llm-gateway-nextjs) (GitHub sign-in, personal API keys, proxy to OpenRouter).
 
