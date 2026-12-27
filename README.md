@@ -40,6 +40,10 @@ Free, self-hosted or offline first, and open to contributions.
 | [**envx**](https://github.com/brittytino/envx) | Environment variables for teams: one small binary, encrypted, with dev, stage and main built in | MIT |
 | [**Lastwrite**](https://github.com/brittytino/secure-data-wiper-tauri-rust) | Erases a drive, reads every byte back and signs a report | MIT |
 | [**Plenary**](https://github.com/brittytino/plenary-conference-management-system) | Conference management: call for papers, peer review, registration and certificates | MIT |
+| [**SHE**](https://github.com/brittytino/offline-women-safety-app) | Android safety app that works without internet: SOS, offline maps and helplines | MIT |
+| [**Showkeeper**](https://github.com/brittytino/showkeeper-theatre-management-system) | Runs a theatre: tickets, snack counters and every display in the building | MIT |
+| [**VoteCrown**](https://github.com/brittytino/votecrown-election-voting-platform) | Elections with secret ballots and checkable results | MIT |
+| [**Alumni Portal**](https://github.com/brittytino/self-hosted-alumni-portal) | A private alumni network: directory, jobs, mentorship and events | AGPL-3.0 |
 | [**Petrol bunk**](https://github.com/brittytino/petrol-bunk-management-system) | Runs a fuel station from its own server: pre-orders, shifts, stock and credit | MIT |
 | [**QP Generator**](https://github.com/brittytino/ai-question-paper-generator) | Question papers with answer keys, made from a teacher's own notes | MIT |
 | [**Secure Vault**](https://github.com/brittytino/offline-password-vault-pwa) | Offline password vault in the browser. Not independently audited | MIT |
