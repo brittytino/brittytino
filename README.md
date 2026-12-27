@@ -109,10 +109,10 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 
 ## ✍️ Writing
 
-- [PSGMX: Building a Real-Time Placement Portal](https://www.tinobritty.in/blog/psgmx-placement-app)
-- [Podlink Case Study: Accountability Through Small Pods](https://www.tinobritty.in/blog/podlink-case-study)
-- [Digitizing Government SOP Workflows](https://www.tinobritty.in/blog/government-sop-digitization)
-- [t_launcher: Designing a Minimal Android Launcher](https://www.tinobritty.in/blog/t-launcher)
+- [PSGMX: From a Flutter App to a Placement Platform Any College Can Run](https://tinobritty.in/blog/psgmx-placement-app)
+- [PodLink: Real-Time Chat for Accountability, Without Losing Messages](https://tinobritty.in/blog/podlink-case-study)
+- [An Offline RAG Assistant for Cybercrime Procedures](https://tinobritty.in/blog/government-sop-digitization)
+- [T_Launcher: An Android Home Screen That Says No](https://tinobritty.in/blog/t-launcher)
 
 ---
 
