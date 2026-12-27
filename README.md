@@ -91,9 +91,9 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 | :--- | :--- | :--- | ---: |
 | [psgmx-placement-platform](https://github.com/brittytino/psgmx-placement-platform) | Placement and academic platform for a real college cohort: Flutter app and Next.js web, role-based access, PostgreSQL row-level security and real-time sync on Supabase. | TypeScript | 20 |
 | [minimal-android-launcher](https://github.com/brittytino/minimal-android-launcher) | Minimal Android launcher built with Kotlin and Jetpack Compose to reduce distraction and screen time. | Kotlin | 8 |
-| [podlink-accountability-pods](https://github.com/brittytino/podlink-accountability-pods) | Small accountability pods with real-time chat, streaks, crisis tools and AI-assisted moderation and matching. Next.js, Socket.IO, Prisma, PostgreSQL. | TypeScript | 6 |
+| [podlink-accountability-pods](https://github.com/brittytino/podlink-accountability-pods) | PodLink: small, anonymous accountability pods with daily check-ins, live chat and help when it gets hard. Next.js, Socket.IO, Prisma and PostgreSQL. | TypeScript | 6 |
 | [cybercrime-sop-rag-assistant](https://github.com/brittytino/cybercrime-sop-rag-assistant) | A fully local Cybercrime SOP assistant for India, combining a FastAPI backend, React frontend, and Ollama-powered RAG system to provide guidance, resources, and reporting workflows without cloud dependencies. | Python | 4 |
-| [secure-data-wiper-tauri-rust](https://github.com/brittytino/secure-data-wiper-tauri-rust) | A cross-platform, verifiable data wiping tool built with Rust, Tauri, and Vue to enable secure IT asset recycling through auditable, standards-compliant data sanitization. | Rust | 2 |
+| [secure-data-wiper-tauri-rust](https://github.com/brittytino/secure-data-wiper-tauri-rust) | Lastwrite: erases a whole drive, reads every byte back to check it, and gives you a signed report. Free desktop app for Windows, macOS and Linux. Rust, Tauri and Vue. | Rust | 2 |
 
 **Languages across original repos:** TypeScript (26) · Python (5) · JavaScript (2) · Kotlin (1) · Rust (1) · Go (1). Counts are repositories, not proficiency.
 
