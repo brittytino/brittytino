@@ -14,7 +14,7 @@ I design software that stays understandable as it grows: clear boundaries, borin
 ## 🧭 How I think about architecture
 
 - **AI produces intelligence, the system of record stays boring.** In [ACPIA](https://github.com/brittytino/chain-of-custody-forensics-platform), immutable evidence storage is separate from recomputable AI analysis.
-- **Fewer moving parts beat clever ones.** [Placement Readiness](https://github.com/brittytino/github-placement-leaderboard) runs a cohort leaderboard on pull requests, Markdown and GitHub Actions: no database, no logins.
+- **Fewer moving parts beat clever ones.** [ChallengeKit](https://github.com/brittytino/challengekit-coding-challenge-platform) runs coding challenges on pull requests and GitHub Actions: no database, no logins.
 - **Keep sensitive data local when you can.** [Cyber SOP Assistant](https://github.com/brittytino/cybercrime-sop-rag-assistant) is a RAG system that runs fully on-device with Ollama.
 - **Fail predictably.** Role-based access, background jobs, blue-green deploys and runbooks in the [PSG recruitment portal](https://github.com/brittytino/psg-recruitment-portal).
 
@@ -26,7 +26,7 @@ I design software that stays understandable as it grows: clear boundaries, borin
 | [**ACPIA**](https://github.com/brittytino/chain-of-custody-forensics-platform) | Agentic investigation assistant with sealed, tamper-evident evidence handling | TypeScript · Python · microservices |
 | [**Cyber SOP Assistant**](https://github.com/brittytino/cybercrime-sop-rag-assistant) | Local-first RAG assistant that guides cybercrime reporting workflows | FastAPI · React · Ollama |
 | [**PodLink**](https://github.com/brittytino/podlink-accountability-pods) | Small accountability pods with real-time chat, streaks and AI-assisted moderation | Next.js · Socket.IO · PostgreSQL |
-| [**Placement Readiness**](https://github.com/brittytino/github-placement-leaderboard) | Transparent leaderboard driven entirely by Git: PRs in, Markdown out | Next.js · GitHub Actions |
+| [**ChallengeKit**](https://github.com/brittytino/challengekit-coding-challenge-platform) | Coding challenges from one repo: auto-graded pull requests and a leaderboard you can replay | Next.js · GitHub Actions |
 | [**t_launcher**](https://github.com/brittytino/minimal-android-launcher) | Minimal Android launcher designed to reduce distraction | Kotlin · Jetpack Compose |
 
 Also: [rescuee](https://www.npmjs.com/package/rescuee) (TypeScript error-handling and validation toolkit on npm) · [Zerly](https://github.com/brittytino/zerly-ai-code-architecture-vscode) (VS Code extension that maps and explains codebases) · [LLM gateway](https://github.com/brittytino/llm-gateway-nextjs) (GitHub sign-in, personal API keys, proxy to OpenRouter).
@@ -41,6 +41,8 @@ Free, self-hosted or offline first, and open to contributions.
 | [**Lastwrite**](https://github.com/brittytino/secure-data-wiper-tauri-rust) | Erases a drive, reads every byte back and signs a report | MIT |
 | [**Plenary**](https://github.com/brittytino/plenary-conference-management-system) | Conference management: call for papers, peer review, registration and certificates | MIT |
 | [**SHE**](https://github.com/brittytino/offline-women-safety-app) | Android safety app that works without internet: SOS, offline maps and helplines | MIT |
+| [**Waddle**](https://github.com/brittytino/waddle) | Android app to lose or gain weight, move more and get back on track after a break | MIT |
+| [**Playfolio**](https://github.com/brittytino/github-portfolio-generator) | Turns GitHub projects into a portfolio people can play with | BSD-3-Clause |
 | [**Showkeeper**](https://github.com/brittytino/showkeeper-theatre-management-system) | Runs a theatre: tickets, snack counters and every display in the building | MIT |
 | [**VoteCrown**](https://github.com/brittytino/votecrown-election-voting-platform) | Elections with secret ballots and checkable results | MIT |
 | [**Alumni Portal**](https://github.com/brittytino/self-hosted-alumni-portal) | A private alumni network: directory, jobs, mentorship and events | AGPL-3.0 |
