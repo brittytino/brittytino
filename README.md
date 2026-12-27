@@ -68,11 +68,11 @@ Free, self-hosted or offline first, and open to contributions.
 
 ## 📊 Live activity
 <!-- LIVE:START -->
-Updated **2026-12-26 UTC** · updated daily.
+Updated **2026-12-27 UTC** · updated daily.
 
 | Public contributions (12 mo) | Public repositories | Stars earned | PRs merged into other projects |
 | ---: | ---: | ---: | ---: |
-| 3511 | 28 | 49 | 12 |
+| 3513 | 32 | 49 | 12 |
 
 Private team work, including code review on product repositories, is not visible to this workflow. GitHub shows it on my profile as anonymised counts.
 
@@ -87,16 +87,16 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 | [minimal-android-launcher](https://github.com/brittytino/minimal-android-launcher) | Minimal Android launcher built with Kotlin and Jetpack Compose to reduce distraction and screen time. | Kotlin | 8 |
 | [podlink-accountability-pods](https://github.com/brittytino/podlink-accountability-pods) | Small accountability pods with real-time chat, streaks, crisis tools and AI-assisted moderation and matching. Next.js, Socket.IO, Prisma, PostgreSQL. | TypeScript | 6 |
 | [cybercrime-sop-rag-assistant](https://github.com/brittytino/cybercrime-sop-rag-assistant) | A fully local Cybercrime SOP assistant for India, combining a FastAPI backend, React frontend, and Ollama-powered RAG system to provide guidance, resources, and reporting workflows without cloud dependencies. | Python | 4 |
-| [fossa](https://github.com/brittytino/fossa) | Self-hosted AI code review platform. Fork of Kodus AI (AGPL-3.0), rebranded and maintained here. | TypeScript | 2 |
+| [secure-data-wiper-tauri-rust](https://github.com/brittytino/secure-data-wiper-tauri-rust) | A cross-platform, verifiable data wiping tool built with Rust, Tauri, and Vue to enable secure IT asset recycling through auditable, standards-compliant data sanitization. | Rust | 2 |
 
-**Languages across original repos:** TypeScript (18) · Python (5) · JavaScript (2) · Kotlin (1) · Go (1) · Vue (1). Counts are repositories, not proficiency.
+**Languages across original repos:** TypeScript (22) · Python (5) · JavaScript (2) · Kotlin (1) · Rust (1) · Go (1). Counts are repositories, not proficiency.
 
 ### Recent Pull Requests
+- [Redesign the launcher around the fox (v1.0.18)](https://github.com/brittytino/minimal-android-launcher/pull/21) — brittytino/minimal-android-launcher · merged
 - [Rename the product to Playfolio](https://github.com/brittytino/github-portfolio-generator/pull/20) — brittytino/github-portfolio-generator · merged
 - [Add six playable templates, a new logo and a new home page](https://github.com/brittytino/github-portfolio-generator/pull/19) — brittytino/github-portfolio-generator · merged
-- [Add six gamified templates, cut Vercel usage, new README](https://github.com/brittytino/github-portfolio-generator/pull/18) — brittytino/github-portfolio-generator · merged
-- [Add playable and illustrated templates, plus a full feature and security upgrade](https://github.com/brittytino/github-portfolio-generator/pull/17) — brittytino/github-portfolio-generator · merged
-- [Remove the old Vercel site and prepare for a fresh deployment](https://github.com/brittytino/podlink-accountability-pods/pull/43) — brittytino/podlink-accountability-pods · merged
+- [Point links to the new repository name](https://github.com/brittytino/plenary-conference-management-system/pull/15) — brittytino/plenary-conference-management-system · merged
+- [Add SMS, WhatsApp and sign-in plugins](https://github.com/brittytino/plenary-conference-management-system/pull/14) — brittytino/plenary-conference-management-system · merged
 
 <sub>Numbers cover public activity only and follow the workflow token’s visibility. PRs above are the most recently updated public PRs.</sub>
 <!-- LIVE:END -->
