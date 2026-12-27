@@ -76,7 +76,7 @@ Updated **2026-12-27 UTC** · updated daily.
 
 | Public contributions (12 mo) | Public repositories | Stars earned | PRs merged into other projects |
 | ---: | ---: | ---: | ---: |
-| 3513 | 32 | 49 | 12 |
+| 3518 | 37 | 49 | 12 |
 
 Private team work, including code review on product repositories, is not visible to this workflow. GitHub shows it on my profile as anonymised counts.
 
@@ -93,7 +93,7 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 | [cybercrime-sop-rag-assistant](https://github.com/brittytino/cybercrime-sop-rag-assistant) | A fully local Cybercrime SOP assistant for India, combining a FastAPI backend, React frontend, and Ollama-powered RAG system to provide guidance, resources, and reporting workflows without cloud dependencies. | Python | 4 |
 | [secure-data-wiper-tauri-rust](https://github.com/brittytino/secure-data-wiper-tauri-rust) | A cross-platform, verifiable data wiping tool built with Rust, Tauri, and Vue to enable secure IT asset recycling through auditable, standards-compliant data sanitization. | Rust | 2 |
 
-**Languages across original repos:** TypeScript (22) · Python (5) · JavaScript (2) · Kotlin (1) · Rust (1) · Go (1). Counts are repositories, not proficiency.
+**Languages across original repos:** TypeScript (26) · Python (5) · JavaScript (2) · Kotlin (1) · Rust (1) · Go (1). Counts are repositories, not proficiency.
 
 ### Recent Pull Requests
 - [Redesign the launcher around the fox (v1.0.18)](https://github.com/brittytino/minimal-android-launcher/pull/21) — brittytino/minimal-android-launcher · merged
