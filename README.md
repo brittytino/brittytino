@@ -31,6 +31,20 @@ I design software that stays understandable as it grows: clear boundaries, borin
 
 Also: [rescuee](https://www.npmjs.com/package/rescuee) (TypeScript error-handling and validation toolkit on npm) · [Zerly](https://github.com/brittytino/zerly-ai-code-architecture-vscode) (VS Code extension that maps and explains codebases) · [LLM gateway](https://github.com/brittytino/llm-gateway-nextjs) (GitHub sign-in, personal API keys, proxy to OpenRouter).
 
+## 📦 Open source you can run
+
+Free, self-hosted or offline first, and open to contributions.
+
+| Project | What it does | Licence |
+| :--- | :--- | :--- |
+| [**envx**](https://github.com/brittytino/envx) | Environment variables for teams: one small binary, encrypted, with dev, stage and main built in | MIT |
+| [**Lastwrite**](https://github.com/brittytino/secure-data-wiper-tauri-rust) | Erases a drive, reads every byte back and signs a report | MIT |
+| [**Plenary**](https://github.com/brittytino/plenary-conference-management-system) | Conference management: call for papers, peer review, registration and certificates | MIT |
+| [**Petrol bunk**](https://github.com/brittytino/petrol-bunk-management-system) | Runs a fuel station from its own server: pre-orders, shifts, stock and credit | MIT |
+| [**QP Generator**](https://github.com/brittytino/ai-question-paper-generator) | Question papers with answer keys, made from a teacher's own notes | MIT |
+| [**Secure Vault**](https://github.com/brittytino/offline-password-vault-pwa) | Offline password vault in the browser. Not independently audited | MIT |
+| [**Spam Sentry**](https://github.com/brittytino/browser-spam-scam-detector) | Checks texts, screenshots and emails for scams, on the device | MIT |
+
 ## 🤝 Team and open source
 
 - **Product team work.** I review and merge pull requests on private product repositories at [infinitica-org](https://github.com/infinitica-org): CI with branch protection, migration-order checks, release promotion across dev, QA and stage, and audit trails. The code is private; GitHub shows the activity on my profile as anonymised counts.
