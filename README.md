@@ -2,8 +2,8 @@
 
 # Hey, I'm Tino 👋
 
-**Full-stack engineer growing into systems architecture and applied AI** · Node · Next.js · Flutter · Python
-Postgraduate (MCA) @ PSG College of Technology, India 🇮🇳
+**System architect and full-stack engineer** · TypeScript · Node · Next.js · Python · PostgreSQL
+System Architect @ Infinitica Solutions · MCA @ PSG College of Technology · Bangalore, India 🇮🇳
 
 I design software that stays understandable as it grows: clear boundaries, boring infrastructure where it counts, and AI used where it earns its place, never as the source of truth.
 
