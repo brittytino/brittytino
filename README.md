@@ -74,11 +74,11 @@ Free, self-hosted or offline first, and open to contributions.
 
 ## 📊 Live activity
 <!-- LIVE:START -->
-Updated **2026-12-28 UTC** · updated daily.
+Updated **2026-12-29 UTC** · updated daily.
 
 | Public contributions (12 mo) | Public repositories | Stars earned | PRs merged into other projects |
 | ---: | ---: | ---: | ---: |
-| 3512 | 30 | 48 | 12 |
+| 3518 | 31 | 48 | 268 |
 
 Private team work, including code review on product repositories, is not visible to this workflow. GitHub shows it on my profile as anonymised counts.
 
@@ -95,7 +95,7 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 | [cybercrime-sop-rag-assistant](https://github.com/brittytino/cybercrime-sop-rag-assistant) | A fully local Cybercrime SOP assistant for India, combining a FastAPI backend, React frontend, and Ollama-powered RAG system to provide guidance, resources, and reporting workflows without cloud dependencies. | Python | 4 |
 | [secure-data-wiper-tauri-rust](https://github.com/brittytino/secure-data-wiper-tauri-rust) | Lastwrite: erases a whole drive, reads every byte back to check it, and gives you a signed report. Free desktop app for Windows, macOS and Linux. Rust, Tauri and Vue. | Rust | 2 |
 
-**Languages across original repos:** TypeScript (22) · Python (3) · Kotlin (1) · Rust (1) · Go (1) · Dart (1). Counts are repositories, not proficiency.
+**Languages across original repos:** TypeScript (22) · Python (3) · JavaScript (2) · Kotlin (1) · Rust (1) · Go (1). Counts are repositories, not proficiency.
 
 ### Recent Pull Requests
 - [Redesign the launcher around the fox (v1.0.18)](https://github.com/brittytino/minimal-android-launcher/pull/21) — brittytino/minimal-android-launcher · merged
