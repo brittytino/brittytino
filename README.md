@@ -74,11 +74,11 @@ Free, self-hosted or offline first, and open to contributions.
 
 ## 📊 Live activity
 <!-- LIVE:START -->
-Updated **2026-12-29 UTC** · updated daily.
+Updated **2026-12-30 UTC** · updated daily.
 
 | Public contributions (12 mo) | Public repositories | Stars earned | PRs merged into other projects |
 | ---: | ---: | ---: | ---: |
-| 3518 | 31 | 48 | 268 |
+| 3537 | 31 | 48 | 272 |
 
 Private team work, including code review on product repositories, is not visible to this workflow. GitHub shows it on my profile as anonymised counts.
 
@@ -93,16 +93,16 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 | [minimal-android-launcher](https://github.com/brittytino/minimal-android-launcher) | T\_Launcher: strict, minimal Android launcher that rewards staying off your phone, with focus sessions, launch delays and a 3D fox. Kotlin and Jetpack Compose. | Kotlin | 8 |
 | [podlink-accountability-pods](https://github.com/brittytino/podlink-accountability-pods) | PodLink: small, anonymous accountability pods with daily check-ins, live chat and help when it gets hard. Next.js, Socket.IO, Prisma and PostgreSQL. | TypeScript | 6 |
 | [cybercrime-sop-rag-assistant](https://github.com/brittytino/cybercrime-sop-rag-assistant) | A fully local Cybercrime SOP assistant for India, combining a FastAPI backend, React frontend, and Ollama-powered RAG system to provide guidance, resources, and reporting workflows without cloud dependencies. | Python | 4 |
-| [secure-data-wiper-tauri-rust](https://github.com/brittytino/secure-data-wiper-tauri-rust) | Lastwrite: erases a whole drive, reads every byte back to check it, and gives you a signed report. Free desktop app for Windows, macOS and Linux. Rust, Tauri and Vue. | Rust | 2 |
+| [fossa](https://github.com/brittytino/fossa) | Self-hosted AI code review platform. Fork of Kodus AI (AGPL-3.0), rebranded and maintained here. | TypeScript | 2 |
 
 **Languages across original repos:** TypeScript (22) · Python (3) · JavaScript (2) · Kotlin (1) · Rust (1) · Go (1). Counts are repositories, not proficiency.
 
 ### Recent Pull Requests
-- [Redesign the launcher around the fox (v1.0.18)](https://github.com/brittytino/minimal-android-launcher/pull/21) — brittytino/minimal-android-launcher · merged
-- [Rename the product to Playfolio](https://github.com/brittytino/github-portfolio-generator/pull/20) — brittytino/github-portfolio-generator · merged
-- [Add six playable templates, a new logo and a new home page](https://github.com/brittytino/github-portfolio-generator/pull/19) — brittytino/github-portfolio-generator · merged
-- [Point links to the new repository name](https://github.com/brittytino/plenary-conference-management-system/pull/15) — brittytino/plenary-conference-management-system · merged
-- [Add SMS, WhatsApp and sign-in plugins](https://github.com/brittytino/plenary-conference-management-system/pull/14) — brittytino/plenary-conference-management-system · merged
+- [feat: offer only the 11 priority exams, local papers tool, monthly exam news](https://github.com/heymey-technologies/turbo/pull/8) — heymey-technologies/turbo · open
+- [release: retire Expo Challenge, tidy onboarding, API production checklist](https://github.com/heymey-technologies/turbo/pull/4) — heymey-technologies/turbo · merged
+- [Remove the last Expo Challenge leftovers](https://github.com/heymey-technologies/turbo/pull/7) — heymey-technologies/turbo · merged
+- [Make CI pass on dev and guard the APK release](https://github.com/heymey-technologies/turbo/pull/6) — heymey-technologies/turbo · merged
+- [Serve releases from the new repo, cut Supabase egress, add the ordered SQL run folder](https://github.com/heymey-technologies/turbo/pull/5) — heymey-technologies/turbo · merged
 
 <sub>Numbers cover public activity only and follow the workflow token’s visibility. PRs above are the most recently updated public PRs.</sub>
 <!-- LIVE:END -->
