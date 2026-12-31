@@ -74,11 +74,11 @@ Free, self-hosted or offline first, and open to contributions.
 
 ## 📊 Live activity
 <!-- LIVE:START -->
-Updated **2026-12-30 UTC** · updated daily.
+Updated **2026-12-31 UTC** · updated daily.
 
 | Public contributions (12 mo) | Public repositories | Stars earned | PRs merged into other projects |
 | ---: | ---: | ---: | ---: |
-| 3537 | 31 | 48 | 272 |
+| 3572 | 31 | 48 | 281 |
 
 Private team work, including code review on product repositories, is not visible to this workflow. GitHub shows it on my profile as anonymised counts.
 
@@ -98,11 +98,11 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 **Languages across original repos:** TypeScript (22) · Python (3) · JavaScript (2) · Kotlin (1) · Rust (1) · Go (1). Counts are repositories, not proficiency.
 
 ### Recent Pull Requests
-- [feat: offer only the 11 priority exams, local papers tool, monthly exam news](https://github.com/heymey-technologies/turbo/pull/8) — heymey-technologies/turbo · open
-- [release: retire Expo Challenge, tidy onboarding, API production checklist](https://github.com/heymey-technologies/turbo/pull/4) — heymey-technologies/turbo · merged
-- [Remove the last Expo Challenge leftovers](https://github.com/heymey-technologies/turbo/pull/7) — heymey-technologies/turbo · merged
-- [Make CI pass on dev and guard the APK release](https://github.com/heymey-technologies/turbo/pull/6) — heymey-technologies/turbo · merged
-- [Serve releases from the new repo, cut Supabase egress, add the ordered SQL run folder](https://github.com/heymey-technologies/turbo/pull/5) — heymey-technologies/turbo · merged
+- [Release: 395 official UPSC past questions](https://github.com/heymey-technologies/turbo/pull/17) — heymey-technologies/turbo · open
+- [feat(content): 395 official UPSC past questions](https://github.com/heymey-technologies/turbo/pull/16) — heymey-technologies/turbo · merged
+- [release: automatic content publishing, picture fix, security updates](https://github.com/heymey-technologies/turbo/pull/15) — heymey-technologies/turbo · merged
+- [feat(content): publish after automatic and AI checks, add the content intake flow](https://github.com/heymey-technologies/turbo/pull/14) — heymey-technologies/turbo · merged
+- [release: current affairs, crash reports and push (off until set up)](https://github.com/heymey-technologies/turbo/pull/13) — heymey-technologies/turbo · merged
 
 <sub>Numbers cover public activity only and follow the workflow token’s visibility. PRs above are the most recently updated public PRs.</sub>
 <!-- LIVE:END -->
