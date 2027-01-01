@@ -74,11 +74,11 @@ Free, self-hosted or offline first, and open to contributions.
 
 ## 📊 Live activity
 <!-- LIVE:START -->
-Updated **2026-12-31 UTC** · updated daily.
+Updated **2027-01-01 UTC** · updated daily.
 
 | Public contributions (12 mo) | Public repositories | Stars earned | PRs merged into other projects |
 | ---: | ---: | ---: | ---: |
-| 3572 | 31 | 48 | 281 |
+| 3575 | 31 | 48 | 282 |
 
 Private team work, including code review on product repositories, is not visible to this workflow. GitHub shows it on my profile as anonymised counts.
 
@@ -98,7 +98,7 @@ Public, original, non-archived projects; ranked by stars, then latest push.
 **Languages across original repos:** TypeScript (22) · Python (3) · JavaScript (2) · Kotlin (1) · Rust (1) · Go (1). Counts are repositories, not proficiency.
 
 ### Recent Pull Requests
-- [Release: 395 official UPSC past questions](https://github.com/heymey-technologies/turbo/pull/17) — heymey-technologies/turbo · open
+- [Release: 395 official UPSC past questions](https://github.com/heymey-technologies/turbo/pull/17) — heymey-technologies/turbo · merged
 - [feat(content): 395 official UPSC past questions](https://github.com/heymey-technologies/turbo/pull/16) — heymey-technologies/turbo · merged
 - [release: automatic content publishing, picture fix, security updates](https://github.com/heymey-technologies/turbo/pull/15) — heymey-technologies/turbo · merged
 - [feat(content): publish after automatic and AI checks, add the content intake flow](https://github.com/heymey-technologies/turbo/pull/14) — heymey-technologies/turbo · merged
